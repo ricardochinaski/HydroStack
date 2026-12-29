@@ -68,6 +68,7 @@ La integración actual y sus rutas se describen en [docs/firebase.md](docs/fireb
 - [Hardware](docs/hardware.md)
 - [Firebase](docs/firebase.md)
 - [Asociación y provisioning](docs/device-provisioning.md)
+- [Organización en GitHub y recursos en Drive](docs/workspace-resources.md)
 - [Material histórico](docs/legacy/README.md)
 
 HydroStack todavía no debe considerarse un producto terminado ni una instalación lista para producción.
